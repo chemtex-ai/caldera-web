@@ -78,6 +78,42 @@ https://caldera-beer.netlify.app/*  https://caldera.beer/:splat   301!
 /*/wp-login.php    /404.html         410
 /wp/*              /404.html         410
 /wordpress/*       /404.html         410
+
+# ---- indexed spam URLs from the compromised WordPress ----
+# These were returning 200 and serving the homepage, so every spam URL Google
+# still had on file looked alive. The canonical tag pointed home, but a 200 is
+# not a deindex signal; 410 is. None of our own pages take query parameters,
+# so matching the homepage on a WordPress query key is unambiguous.
+/  p=:v              /404.html         410
+/  page_id=:v        /404.html         410
+/  cat=:v            /404.html         410
+/  tag=:v            /404.html         410
+/  author=:v         /404.html         410
+/  s=:v              /404.html         410
+/  feed=:v           /404.html         410
+/  m=:v              /404.html         410
+/  attachment_id=:v  /404.html         410
+/  paged=:v          /404.html         410
+
+# ---- WordPress permalink and metadata shapes: 404 says "maybe later",
+#      410 says "gone", which is what gets them out of the index ----
+/2019/*            /404.html         410
+/2020/*            /404.html         410
+/2021/*            /404.html         410
+/2022/*            /404.html         410
+/2023/*            /404.html         410
+/2024/*            /404.html         410
+/2025/*            /404.html         410
+/category/*        /404.html         410
+/tag/*             /404.html         410
+/author/*          /404.html         410
+/trackback/*       /404.html         410
+/*/trackback       /404.html         410
+/wp-sitemap.xml    /404.html         410
+/wp-sitemap-*.xml  /404.html         410
+/sitemap_index.xml /404.html         410
+/readme.html       /404.html         410
+/license.txt       /404.html         410
 """, encoding="utf-8")
 
 # ---------- 404 ----------
