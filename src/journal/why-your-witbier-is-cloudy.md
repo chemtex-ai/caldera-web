@@ -57,7 +57,7 @@ often look murky rather than softly cloudy, and it will usually smell wrong befo
 it looks wrong: sour, solventy, like wet cardboard. Trust your nose over your eyes.
 
 Freshness matters more for unfiltered beer than for filtered. Keep it cold, drink
-it within three months of the date on the bottle, and finish an opened bottle
+it within six months of the date on the bottle, and finish an opened bottle
 within a week.
 
 ## How to pour it
