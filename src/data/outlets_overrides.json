@@ -1,0 +1,10 @@
+{
+  "_comment": "Human decisions that the automatic rules cannot make. Keyed on retail_id, which is stable; names are not. 'hold' keeps an outlet off the site and says why. 'name' replaces the cleaned trading name.",
+  "hold": {
+    "04/2025/0013": "ERP zone says Kolkata (Central) but the outlet is in Matigara, Siliguri. Publishing it would send a customer to the wrong city. Release once the ERP zone is corrected.",
+    "08/2025/0001": "ERP zone says Hooghly but the outlet is in Mathabhanga, Cooch Behar. Same problem.",
+    "26/2014/0010": "Name is 'FL OFF shop at PS- Nimta' - a police-station reference, not a trading name a customer could look for.",
+    "27/2013/0012": "Name is 'Chandpur GP' - a gram panchayat, not a shop front."
+  },
+  "name": {}
+}

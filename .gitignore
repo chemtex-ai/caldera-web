@@ -18,3 +18,7 @@ node_modules/
 brochure/
 *trade*.pdf
 prices.json
+
+# NEVER commit: the ERP connection string. This repository is public.
+.env
+*.dsn
