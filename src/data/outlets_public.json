@@ -1,12 +1,10 @@
 [
  {
   "name": "Aafter 9 Restaurant cum Bar",
-  "raw": "Aafter 9 Restaurant cum Bar",
   "area": "Alipore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Amit Das",
@@ -19,120 +17,101 @@
  },
  {
   "name": "Blossom",
-  "raw": "Blossom F L Off Shop",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Calcutta Greens",
-  "raw": "Calcutta Greens FL Off Shop",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Chilis Grill & BAR",
-  "raw": "CHILIS GRILL & BAR",
   "area": "Alipore",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Classic",
-  "raw": "Classic FL Off Shop",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Club Urbana",
-  "raw": "CLUB URBANA",
   "area": "Alipore",
   "type": "Club",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Golden Empire",
-  "raw": "Golden Empire",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Golf Green Market",
-  "raw": "Golf Green Market CS Shop",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
+ },
+ {
+  "name": "Haridevpur",
+  "area": "Alipore",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Ice Cube",
-  "raw": "Ice Cube",
   "area": "Alipore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Illussion",
-  "raw": "Illussion",
   "area": "Alipore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "JW Marriott Kolkata",
-  "raw": "JW MARRIOTT KOLKATA",
   "area": "Alipore",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Jadavpur",
-  "raw": "Jadavpur F.L Off Shop",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Joynagar",
-  "raw": "Joynagar FL Off shop",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "K.M.C. Ward No. 96 C.S. Shop",
-  "raw": "K.M.C. Ward No. 96 C.S. Shop",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Kashinath Bhattacharjee",
@@ -145,858 +124,738 @@
  },
  {
   "name": "Paimana",
-  "raw": "Paimana FL On Shop",
   "area": "Alipore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Rehans",
-  "raw": "Rehans FL Off Shop",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Rococo",
-  "raw": "ROCOCO",
   "area": "Alipore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Sparkling Stores",
-  "raw": "SPARKLING STORES",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Spencers Retail",
-  "raw": "M/s. Spencers Retail Ltd.",
   "area": "Alipore",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
- },
- {
-  "name": "Spencers Retail , Vishnu Regency",
-  "raw": "Spencers Retail Limited, Vishnu Regency",
-  "area": "Alipore",
-  "type": "Supermarket",
-  "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Spencers Retail South City Mall",
-  "raw": "Spencers Retail South City Mall",
   "area": "Alipore",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
+ },
+ {
+  "name": "Spencers Retail, Vishnu Regency",
+  "area": "Alipore",
+  "type": "Supermarket",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Spencers, Upohar Town Center",
-  "raw": "SPENCERS, UPOHAR TOWN CENTER",
   "area": "Alipore",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
+ },
+ {
+  "name": "Spice of JOY",
+  "area": "Alipore",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Szafran",
-  "raw": "SZAFRAN",
   "area": "Alipore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Tapan Sen C.S Off/",
-  "raw": "Tapan Sen C.S Off/On Shop",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "The Everest Stores",
-  "raw": "The Everest Stores",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
+ },
+ {
+  "name": "The Spring Club",
+  "area": "Alipore",
+  "type": "Club",
+  "tap": true,
+  "pint": false
  },
  {
   "name": "The Tollygunge Club",
-  "raw": "The Tollygunge Club",
   "area": "Alipore",
   "type": "Club",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
+ },
+ {
+  "name": "Tolly Stores",
+  "area": "Alipore",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "UDC Wine Shop",
+  "area": "Alipore",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Ullash",
-  "raw": "Ullash FL Off Shop",
   "area": "Alipore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Beezpur",
-  "raw": "Beezpur FL Off Shop",
   "area": "Barrackpore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Blue Star, Restaurant-cum-Bar",
-  "raw": "Blue Star, Restaurant-cum-Bar",
   "area": "Barrackpore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Crematorium Street Contry Spirit Shop",
-  "raw": "Crematorium Street Contry Spirit Shop",
   "area": "Barrackpore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Dinners Bar cum Restaurant",
-  "raw": "Dinners Bar Cum Restaurant",
   "area": "Barrackpore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Gorabazar",
-  "raw": "Gorabazar FL OFF Shop",
   "area": "Barrackpore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Hornbill Restaurant cum BAR",
-  "raw": "HORNBILL RESTAURANT CUM BAR",
   "area": "Barrackpore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Maharaja Restaurant-cum-bar",
-  "raw": "MAHARAJA RESTAURANT-CUM-BAR",
   "area": "Barrackpore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Moonlit",
-  "raw": "Moonlit F.L On shop",
   "area": "Barrackpore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Oasis 69 Restaurant",
-  "raw": "Oasis 69 Restaurant",
   "area": "Barrackpore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "P.S.D",
-  "raw": "P.S.D. FL ON Shop",
   "area": "Barrackpore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "SKS Restaurant",
-  "raw": "SKS RESTAURANT",
   "area": "Barrackpore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Sheraton Restaurant cum Bar",
-  "raw": "Sheraton Restaurant Cum Bar",
   "area": "Barrackpore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Sodepur",
-  "raw": "Sodepur FL OFF shop",
   "area": "Barrackpore",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Tanisha Bar-cum-Restaurant",
-  "raw": "Tanisha Bar-cum-Restaurant",
   "area": "Barrackpore",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Babumashai Restaurant cum Bar",
-  "raw": "Babumashai Restaurant cum Bar",
   "area": "Baruipur",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
+ },
+ {
+  "name": "Bijoygunge Bazar",
+  "area": "Baruipur",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Dumurdaha Nityanandapore",
-  "raw": "Dumurdaha Nityanandapore CS Shop",
   "area": "Baruipur",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "LMS Satyaranarayan Resorts",
-  "raw": "LMS SATYARANARAYAN RESORTS PVT. LTD.",
   "area": "Baruipur",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Lunamo",
-  "raw": "LUNAMO",
   "area": "Baruipur",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Rajpur",
-  "raw": "RAJPUR FL Off SHOP",
   "area": "Baruipur",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "The Belief Restaurant",
-  "raw": "THE BELIEF RESTAURANT",
   "area": "Baruipur",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Tulip Restaurant-cum-bar",
-  "raw": "TULIP RESTAURANT-CUM-BAR",
   "area": "Baruipur",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Preach",
-  "raw": "PREACH",
   "area": "Central Kolkata",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Chinese Restaurant cum Bar",
-  "raw": "Chinese Restaurant cum Bar",
   "area": "Diamond Harbour",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Nungi",
-  "raw": "Nungi FL Off Shop",
   "area": "Diamond Harbour",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Spencers, Maheshtala",
-  "raw": "SPENCERS, MAHESHTALA",
   "area": "Diamond Harbour",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
+ },
+ {
+  "name": "Fiesta",
+  "area": "Howrah",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Ichapur",
-  "raw": "Ichapur CS Shop",
   "area": "Howrah",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
-  "name": "Spencers Retail , Aurobindo Mall",
-  "raw": "SPENCERS RETAIL LIMITED, AUROBINDO MALL",
+  "name": "Spencers Retail, Aurobindo Mall",
   "area": "Howrah",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Spencers, RD Mall",
-  "raw": "SPENCERS, RD MALL",
   "area": "Howrah",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Anandamoyeetala",
-  "raw": "Anandamoyeetala F.L. Off Shop",
   "area": "Nadia",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Surya",
-  "raw": "SURYA F.L. ON SHOP",
   "area": "North 24-Parganas",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Broadway Hotel",
-  "raw": "Broadway Hotel",
   "area": "North Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Castle Wines",
-  "raw": "CASTLE WINES",
   "area": "North Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
+ },
+ {
+  "name": "Destination 16",
+  "area": "North Kolkata",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Ganges Voyager-ii",
+  "area": "North Kolkata",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Infinity Wine",
-  "raw": "INFINITY WINE",
   "area": "North Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Manor Floatel",
-  "raw": "Manor Floatel Ltd",
   "area": "North Kolkata",
   "type": "Bar & Restaurant",
-  "tap": false,
-  "pint": true,
-  "review": []
+  "tap": true,
+  "pint": true
  },
  {
   "name": "New Kolkata Bar",
-  "raw": "New Kolkata Bar",
   "area": "North Kolkata",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "R.D. & Sons",
-  "raw": "R.D. & Sons Pvt. Ltd.",
   "area": "North Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Spencers Retail",
-  "raw": "SPENCERS RETAIL LTD",
   "area": "North Kolkata",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "The Calcutta Swimming Club",
-  "raw": "The Calcutta Swimming Club",
   "area": "North Kolkata",
   "type": "Club",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "The Power FL Off",
-  "raw": "The Power FL off",
   "area": "North Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Ultdanga Stores",
-  "raw": "Ultdanga Stores",
   "area": "North Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "AJ Café & Lounge (Mood Box)",
-  "raw": "AJ Café & Lounge (Mood Box)",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Abcos Food Plaza",
-  "raw": "ABCOS Food Plaza",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Ambrosia",
-  "raw": "Ambrosia",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Beans N Barrels",
-  "raw": "BEANS N BARRELS",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Bistro-y",
-  "raw": "BISTRO-Y",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Blaze Restaurant",
-  "raw": "BLAZE RESTAURANT",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "California Restaurant cum BAR",
-  "raw": "CALIFORNIA RESTAURANT CUM BAR",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Canteen Pub & Grub",
-  "raw": "Canteen Pub & Grub",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Chai Break",
-  "raw": "Chai Break",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Club DE Golf",
-  "raw": "CLUB DE GOLF",
   "area": "Salt Lake & Bidhannagar",
   "type": "Club",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Fenicia Club",
-  "raw": "FENICIA CLUB",
   "area": "Salt Lake & Bidhannagar",
   "type": "Club",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Five Mad Men",
-  "raw": "Five Mad Men",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Glook",
-  "raw": "GLOOK",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Golden City",
-  "raw": "Golden City",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Harishchandrapur",
-  "raw": "Harishchandrapur FL OFF Shop",
   "area": "Salt Lake & Bidhannagar",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Holiday Inn Express-Airport",
-  "raw": "Holiday Inn Express-Airport",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Ibis Kolkata",
-  "raw": "IBIS KOLKATA",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Jaisalmer",
-  "raw": "JAISALMER",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "K Local",
-  "raw": "K LOCAL",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Kommoners",
-  "raw": "Kommoners",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
+ },
+ {
+  "name": "Malt",
+  "area": "Salt Lake & Bidhannagar",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "More",
-  "raw": "MORE",
   "area": "Salt Lake & Bidhannagar",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "New Barrackpore-Madhyamgram",
-  "raw": "New Barrackpore-Madhyamgram CS Shop",
   "area": "Salt Lake & Bidhannagar",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "New Town",
-  "raw": "New Town FL ON Shop",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Novotel-kolkata Hotel & Residences",
-  "raw": "NOVOTEL-KOLKATA HOTEL & RESIDENCES",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "O2-Oxygen",
-  "raw": "O2-Oxygen",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Opium BAR cum Restaurant",
-  "raw": "OPIUM BAR CUM RESTAURANT",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Patharghata GP",
-  "raw": "Patharghata GP CS Shop",
   "area": "Salt Lake & Bidhannagar",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Patipukur",
-  "raw": "Patipukur CS Shop",
   "area": "Salt Lake & Bidhannagar",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Rajarhat",
-  "raw": "Rajarhat CS Shop",
   "area": "Salt Lake & Bidhannagar",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Rajarhat Gopalpur",
-  "raw": "Rajarhat Gopalpur CS Shop",
   "area": "Salt Lake & Bidhannagar",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Salt Lake Wine",
-  "raw": "SALT LAKE WINE FL OFF SHOP",
   "area": "Salt Lake & Bidhannagar",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Silver Sands",
-  "raw": "Silver Sands",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Spencers Laketown Super",
-  "raw": "Spencers Laketown Super",
   "area": "Salt Lake & Bidhannagar",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
-  "name": "Spencers Retail . [Patharghata]",
-  "raw": "Spencers Retail Ltd. [Patharghata]",
+  "name": "Spencers Retail. [Patharghata]",
   "area": "Salt Lake & Bidhannagar",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "The BAR of the Westin Kolkata Rajarhat",
-  "raw": "THE BAR of The Westin Kolkata Rajarhat",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "The Bongz Restaurant & Bar",
-  "raw": "The Bongz Restaurant & Bar",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "The Cult",
-  "raw": "The Cult",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "The Spirits",
-  "raw": "THE SPIRITS",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Traffic Gastropub",
-  "raw": "TRAFFIC GASTROPUB",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": true
+ },
+ {
+  "name": "Travel Club",
+  "area": "Salt Lake & Bidhannagar",
+  "type": "Club",
+  "tap": true,
+  "pint": false
  },
  {
   "name": "UNO Pizzeria & Grill",
-  "raw": "UNO PIZZERIA & GRILL",
   "area": "Salt Lake & Bidhannagar",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Alipore Stores",
-  "raw": "M/s Alipore Stores",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Apeejay Surrendra Park Hotels",
-  "raw": "APEEJAY SURRENDRA PARK HOTELS LTD",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Ashok Dutta",
@@ -1009,57 +868,52 @@
  },
  {
   "name": "Ballygunge Stores",
-  "raw": "BALLYGUNGE STORES",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Bhowanipore New Palace Club",
-  "raw": "Bhowanipore New Palace Club",
   "area": "South Kolkata",
   "type": "Club",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Bistro by the Park",
-  "raw": "Bistro by the Park",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Calcutta Club",
-  "raw": "Calcutta Club",
   "area": "South Kolkata",
   "type": "Club",
   "tap": true,
-  "pint": true,
-  "review": []
+  "pint": true
+ },
+ {
+  "name": "Calcutta Ladies Golf Club",
+  "area": "South Kolkata",
+  "type": "Club",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Calcutta Rowing Club",
-  "raw": "CALCUTTA ROWING CLUB",
   "area": "South Kolkata",
   "type": "Club",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Cheers Wine",
-  "raw": "CHEERS WINE PVT LTD.",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Chilis",
@@ -1081,129 +935,108 @@
  },
  {
   "name": "Chowringhee Wine Stores",
-  "raw": "Chowringhee Wine Stores",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Club Skinny MOS Jazz Association",
-  "raw": "CLUB SKINNY MOS JAZZ ASSOCIATION",
   "area": "South Kolkata",
   "type": "Club",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Dalhousie Institute",
-  "raw": "Dalhousie Institute",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Dasguptas",
-  "raw": "DASGUPTAS Fl Off Shop",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
+ },
+ {
+  "name": "Dreamland Restaurant",
+  "area": "South Kolkata",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Echoes Kolkata",
-  "raw": "ECHOES KOLKATA",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Forum Mall Management Services",
-  "raw": "M/s Forum Mall Management Services Pvt. Ltd",
   "area": "South Kolkata",
-  "type": "Wine Shop",
+  "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Glenburn Penthouse",
-  "raw": "GLENBURN PENTHOUSE",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Golden Harvest and China Valley",
-  "raw": "GOLDEN HARVEST AND CHINA VALLEY",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Green Palace",
-  "raw": "GREEN PALACE",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "High Spirit Barons",
-  "raw": "M/s High Spirit Barons LLP",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Hola",
-  "raw": "HOLA",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Irish House",
-  "raw": "M/s Irish House",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Kanchantala Country Spirit Shop",
-  "raw": "Kanchantala Country Spirit Shop",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Lytton Hotel",
-  "raw": "Lytton Hotel",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Ma Kamakshya Marketing Agency",
@@ -1216,12 +1049,10 @@
  },
  {
   "name": "Maharaja",
-  "raw": "Maharaja FL Off Shop",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Mallika Ghosh",
@@ -1252,129 +1083,108 @@
  },
  {
   "name": "Natures Basket, Spencers Park Street",
-  "raw": "Natures Basket, Spencers Park Street",
   "area": "South Kolkata",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Oasis Restaurant",
-  "raw": "OASIS RESTAURANT",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Ordnance Club",
-  "raw": "Ordnance Club",
   "area": "South Kolkata",
   "type": "Club",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Peter Cat Restaurant",
-  "raw": "Peter Cat Restaurant",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Princeton Club",
-  "raw": "Princeton Club",
   "area": "South Kolkata",
   "type": "Club",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Publik Restro Pub",
-  "raw": "Publik Restro Pub",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "RED Kitchen & Lounge Club",
-  "raw": "M/S- RED KITCHEN & LOUNGE CLUB",
   "area": "South Kolkata",
   "type": "Club",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
+ },
+ {
+  "name": "Ranees",
+  "area": "South Kolkata",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Regent Stores",
-  "raw": "REGENT STORES",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Relax Beer Bar",
-  "raw": "Relax Beer Bar",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Royal Calcutta Turf Club",
-  "raw": "Royal Calcutta Turf Club",
   "area": "South Kolkata",
   "type": "Club",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "S-Cube Games & Hospitality",
-  "raw": "S-Cube Games & Hospitality Pvt. Ltd",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "Samar",
-  "raw": "Samar FL Off Shop",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Solace",
-  "raw": "Solace Fl Off Shop",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "South END Stores",
-  "raw": "SOUTH END STORES",
   "area": "South Kolkata",
   "type": "Wine Shop",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Spencers",
@@ -1494,75 +1304,66 @@
   "review": []
  },
  {
-  "name": "Spencers Retail , Gariahat Mall",
-  "raw": "SPENCERS RETAIL LIMITED, GARIAHAT MALL",
+  "name": "Spencers Retail, Gariahat Mall",
   "area": "South Kolkata",
   "type": "Supermarket",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "Steakalicous Restaurantuer",
-  "raw": "STEAKALICOUS RESTAURANTUER",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  },
  {
   "name": "TGI Fridays",
-  "raw": "TGI FRIDAYS",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": true
  },
  {
   "name": "Tall Tales (unit of Crystal Ball Events)",
-  "raw": "TALL TALES (unit of CRYSTAL BALL EVENTS)",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": false,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "The Bikers Cafe",
-  "raw": "THE BIKERS CAFE PVT.LTD.",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
+ },
+ {
+  "name": "The Calcutta Racket Club",
+  "area": "South Kolkata",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "The Grid Restaurant-cum- Bar",
-  "raw": "THE GRID Restaurant-cum- Bar",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": true,
-  "review": []
+  "pint": true
  },
  {
   "name": "The Lake Club",
-  "raw": "THE LAKE CLUB LTD.",
   "area": "South Kolkata",
   "type": "Club",
-  "tap": false,
-  "pint": true,
-  "review": []
+  "tap": true,
+  "pint": true
  },
  {
   "name": "WOW China",
-  "raw": "WOW CHINA",
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": false,
-  "review": []
+  "pint": false
  }
 ]

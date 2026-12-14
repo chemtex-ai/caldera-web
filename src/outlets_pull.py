@@ -16,7 +16,7 @@ repository is public; do not put it in a file here.
 Writes src/data/outlets_public.json (committed, public-safe: four fields) and
 outlets_review.json (gitignored, the human-review queue).
 """
-import os, sys, json, pathlib, argparse
+import os, sys, re, json, pathlib, argparse
 import outlets_clean as clean
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -76,28 +76,84 @@ def overrides():
     return {'hold': o.get('hold', {}), 'name': o.get('name', {})}
 
 
+def key(rec):
+    """Merge key. retail_id is the stable identifier but it is an excise
+    registration number, so it never reaches the published file; name plus
+    area is stable enough for a list that only ever grows."""
+    return (re.sub(r'[^a-z0-9]', '', rec['name'].lower()), rec['area'])
+
+
 def write(recs, source):
+    """The published list is CUMULATIVE. A refresh adds outlets and refreshes
+    the details of ones already listed; it never drops a listing just because
+    an outlet has not reordered lately. A bar working through a December
+    delivery is still somewhere a customer can find the beer in February.
+
+    The only way off the list is an explicit entry in outlets_overrides.json,
+    which is a human decision with a reason attached.
+    """
     ov = overrides()
     for o in recs:
         rid = o.get('retail_id', '')
         if rid in ov['name']: o['name'] = ov['name'][rid]
         if rid in ov['hold']: o['review'].append('held: ' + ov['hold'][rid])
     ok, review = clean.split(recs)
-    public = [{k: o[k] for k in ('name', 'area', 'type', 'tap', 'pint')} for o in ok]
-    (HERE / 'data').mkdir(exist_ok=True)
-    (HERE / 'data' / 'outlets_public.json').write_text(
-        json.dumps(sorted(public, key=lambda o: (o['area'], o['name'])), ensure_ascii=False, indent=1),
-        encoding='utf-8')
+
+    data = HERE / 'data'
+    data.mkdir(exist_ok=True)
+    existing = []
+    f = data / 'outlets_public.json'
+    if f.exists():
+        existing = json.loads(f.read_text(encoding='utf-8'))
+
+    # The existing list is kept VERBATIM. It legitimately holds several entries
+    # that share a name and an area - nine Spencers Retail branches in South
+    # Kolkata, for one - so a key-based merge would silently collapse them.
+    # Nothing is ever lost: we only append keys that are not already present,
+    # and refresh details where a key is unambiguous on both sides.
+    from collections import Counter
+    have = Counter(key(o) for o in existing)
+    fresh = {}
+    for o in ok:
+        rec = {k: o[k] for k in ('name', 'area', 'type', 'tap', 'pint')}
+        fresh.setdefault(key(rec), []).append(rec)
+
+    public, updated, added = [], [], []
+    for o in existing:
+        k = key(o)
+        cand = fresh.get(k, [])
+        if have[k] == 1 and len(cand) == 1 and cand[0] != o:
+            public.append(cand[0]); updated.append(cand[0]['name'])
+        else:
+            public.append(dict(o))          # ambiguous or unchanged: leave it alone
+    for k, recs_ in fresh.items():
+        if k not in have:
+            public.extend(recs_); added.extend(r['name'] for r in recs_)
+
+    held_names = {o['name'] for o in review if any(r.startswith('held:') for r in o['review'])}
+    removed = [o['name'] for o in public if o['name'] in held_names]
+    public = [o for o in public if o['name'] not in held_names]
+
+    public = sorted(public, key=lambda o: (o['area'], o['name']))
+    f.write_text(json.dumps(public, ensure_ascii=False, indent=1), encoding='utf-8')
     (HERE / 'outlets_review.json').write_text(
         json.dumps(review, ensure_ascii=False, indent=1), encoding='utf-8')
+
     print(clean.report(recs, ok, source))
-    return ok, review
+    print(f"\nlisting was      : {len(existing)}")
+    print(f"  added          : {len(added)}")
+    print(f"  details updated: {len(updated)}")
+    print(f"  held (override): {len(removed)}")
+    print(f"listing now      : {len(public)}")
+    if added:   print("\nADDED: " + ", ".join(sorted(added)))
+    if removed: print("HELD : " + ", ".join(sorted(removed)))
+    return public, review
 
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('--days', type=int, default=90,
-                    help='sale window that counts as currently available (default 90)')
+    ap.add_argument('--days', type=int, default=180,
+                    help='sale window that counts as currently available (default 180: a bottle keeps six months, so stock bought inside that window may still be on the shelf)')
     a = ap.parse_args()
     dsn = os.environ.get('CALDERA_ERP_DSN')
     if not dsn:
