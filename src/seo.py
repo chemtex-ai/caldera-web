@@ -55,7 +55,7 @@ META = {
  "index.html": ("Caldera — Calcutta's Finest Craft Beer | Kolkata",
    "Caldera is a craft beer brand from Kolkata. Witbier, Pilsner, Strong Lager and Hefeweizen, served on tap and by the pint across the city."),
  "find.html": ("Where to Find Caldera — Craft Beer Near You in Kolkata",
-   "Bars, clubs and stores across Kolkata serving Caldera on tap or by the pint. Search by name, or narrow it down to your part of the city."),
+   "Bars, clubs and stores across Kolkata and Siliguri serving Caldera on tap or by the pint. Search by name, or narrow it down to your area."),
  "ontap.html": ("Caldera On Tap — Draught Craft Beer in Kolkata",
    "Three Caldera styles poured fresh from the keg: Hefeweizen, Blue and Strong. Find the bars and taprooms pouring Caldera on draught."),
  "yellow.html": ("Caldera Witbier — Belgian-Style Wheat Beer, Kolkata",

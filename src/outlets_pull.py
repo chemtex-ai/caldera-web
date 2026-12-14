@@ -36,7 +36,7 @@ with per as (
     and ss.sale_date >= current_date - %(days)s
   group by ss.outlet_id
 )
-select o.retail_id, o.party_name, o.zone, o.outlet_type,
+select o.retail_id, o.party_name, o.zone, o.area, o.outlet_type,
        case when p.has_keg and p.has_bottle then 'Both'
             when p.has_keg then 'Keg' else 'Bottle' end as fmt
 from per p
@@ -63,7 +63,7 @@ def fetch(dsn, days):
 def build(rows):
     recs = []
     for r in rows:
-        rec = clean.to_public(r['party_name'], r['zone'], r['outlet_type'], r['fmt'])
+        rec = clean.to_public(r['party_name'], r['zone'], r['outlet_type'], r['fmt'], r.get('area'))
         rec['retail_id'] = r['retail_id']   # review queue only; never reaches the site
         recs.append(rec)
     return recs

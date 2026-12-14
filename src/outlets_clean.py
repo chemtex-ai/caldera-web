@@ -17,8 +17,22 @@ ZONE = {
     'Alipur Excise District': 'Alipore', 'Barrackpore Excise District': 'Barrackpore',
     'Baruipur Excise District': 'Baruipur', 'Diamond Harbour Excise District': 'Diamond Harbour',
     'Howrah Industrial': 'Howrah', 'Nadia': 'Nadia',
-    'North 24-Parganas (Rural)': 'North 24-Parganas',
+    'North 24-Parganas (Rural)': 'North 24-Parganas', 'WB-Siliguri': 'Siliguri',
 }
+
+# Siliguri sits across Darjeeling and Jalpaiguri districts, so the ERP zone
+# cannot place it: "Jalpaiguri > Jalpaiguri" covers both Siliguri and Dhupguri
+# sixty kilometres away. These localities are matched on the outlet's own area
+# field and win over the zone, which also rescues outlets whose zone is simply
+# wrong. Anything not listed here falls through to the zone map and, failing
+# that, to human review - a guess would send someone to the wrong town.
+SILIGURI = ('siliguri', 'matigara', 'matighara', 'pradhan nagar', 'sevoke',
+            'champasari', 'dabgram', 'njp', 'new jalpaiguri', 'bagdogra',
+            'salugara', 'naxalbari', 'mittal bus terminus', 'hill cart',
+            'hakimpara', 'khalpara', 'uttorayon', 'jalpai more')
+# "City Centre" is deliberately NOT here: it names a mall in Siliguri, in
+# Durgapur and in Salt Lake, and matching it put a Salt Lake outlet in
+# Siliguri. An outlet it would have caught goes to review instead.
 
 TYPE = {'OnShop – Stand Alone': 'Bar & Restaurant', 'OnShop – Social Club': 'Club',
         'OffShop - Retail': 'Wine Shop', 'OffShop – Modern Trade': 'Supermarket'}
@@ -51,7 +65,9 @@ def clean_name(n):
     return titlecase(n)
 
 
-def area(z):
+def area(z, raw_area=None):
+    a = str(raw_area or '').lower()
+    if any(t in a for t in SILIGURI): return 'Siliguri'
     z = str(z or '')
     for k, v in ZONE.items():
         if k in z: return v
@@ -100,13 +116,13 @@ def name_needs_review(raw_name, cleaned):
     return False
 
 
-def to_public(raw_name, zone, outlet_type, fmt):
+def to_public(raw_name, zone, outlet_type, fmt, raw_area=None):
     """One internal record -> one public record, with review reasons attached.
 
     fmt is 'Keg' | 'Bottle' | 'Both'. Only four fields ever reach the site:
     name, area, venue type, and whether it serves on tap, by the pint or both.
     """
-    nm, ar = clean_name(raw_name), area(zone)
+    nm, ar = clean_name(raw_name), area(zone, raw_area)
     review = []
     if not ar: review.append('area missing')
     if re.match(r'^\s*[\d/]', str(raw_name)): review.append('address as name')

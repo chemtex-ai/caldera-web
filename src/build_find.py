@@ -18,7 +18,7 @@ chips='<button class="achip is-on" data-area="">All areas</button>' + ''.join(
 BODY=f'''<section class="chero chero-tight"><div class="wrap maxw">
   <div class="eyebrow">Where to Find Caldera</div>
   <h1>Find <span class="oname">CALDERA</span> <em>near you.</em></h1>
-  <p>Search by name, or narrow it down to your part of the city.</p>
+  <p>Search by name, or narrow it down to your area.</p>
 </div></section>
 
 <section class="sec outlets"><div class="wrap maxw">
@@ -55,7 +55,7 @@ BODY=f'''<section class="chero chero-tight"><div class="wrap maxw">
 
 <section class="sec bg-black cta-band"><div class="wrap maxw ctab">
   <h2>Can't spot it yet?</h2>
-  <p>We're growing across the city fast, and new outlets come on all the time. Tell us where you are and which beer you're after.</p>
+  <p>We're growing fast across Bengal, and new outlets come on all the time. Tell us where you are and which beer you're after.</p>
   <div class="hero-ctas">
     <a class="btn btn-gold" href="contact.html">Ask About Availability</a>
     <a class="btn btn-ghost" href="contact.html">Stock or Serve Caldera</a>

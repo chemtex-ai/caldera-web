@@ -504,7 +504,7 @@
   "name": "Manor Floatel",
   "area": "North Kolkata",
   "type": "Bar & Restaurant",
-  "tap": true,
+  "tap": false,
   "pint": true
  },
  {
@@ -842,6 +842,83 @@
   "type": "Bar & Restaurant",
   "tap": true,
   "pint": false
+ },
+ {
+  "name": "BEVCO Retail, Champasari",
+  "area": "Siliguri",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Ecstasy",
+  "area": "Siliguri",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Hotel Dolly",
+  "area": "Siliguri",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Kaidi Kitchen",
+  "area": "Siliguri",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "LEV 1",
+  "area": "Siliguri",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Lotus Paragon",
+  "area": "Siliguri",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Pyasa",
+  "area": "Siliguri",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Raise a Glass Restaurant cum Bar",
+  "area": "Siliguri",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Spencers",
+  "area": "Siliguri",
+  "type": "Supermarket",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Spencers Retail, Vega Mall",
+  "area": "Siliguri",
+  "type": "Supermarket",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "The Emporio",
+  "area": "Siliguri",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
  },
  {
   "name": "Alipore Stores",
@@ -1322,7 +1399,7 @@
   "area": "South Kolkata",
   "type": "Bar & Restaurant",
   "tap": true,
-  "pint": true
+  "pint": false
  },
  {
   "name": "Tall Tales (unit of Crystal Ball Events)",

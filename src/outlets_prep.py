@@ -26,7 +26,7 @@ rows = [dict(zip(hdr, r)) for r in ws.iter_rows(min_row=2, values_only=True) if 
 
 recs = []
 for r in rows:
-    rec = clean.to_public(r['Outlet Name'], r['Zone'], r['Outlet Type'], r['Format'])
+    rec = clean.to_public(r['Outlet Name'], r['Zone'], r['Outlet Type'], r['Format'], r.get('Area'))
     rec['retail_id'] = r.get('Retail ID', '')
     recs.append(rec)
 
