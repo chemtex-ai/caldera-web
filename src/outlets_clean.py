@@ -38,7 +38,10 @@ TYPE = {'OnShop – Stand Alone': 'Bar & Restaurant', 'OnShop – Social Club': 
         'OffShop - Retail': 'Wine Shop', 'OffShop – Modern Trade': 'Supermarket'}
 
 LEGAL = re.compile(r'\s*\b(a unit of.*|pvt\.?\s*ltd\.?|private limited|pvt\.?|ltd\.?|limited|llp)\b\s*', re.I)
-SHOPY = re.compile(r'\s*\b(f\s*\.?\s*l\s*\.?\s*(off|on)\s*shop|floff\s*shop|c\s*s\s*shop|csshop|off\s*shop|on\s*shop)\b\s*(-\s*\d+)?', re.I)
+# Licence-register suffixes: "FL Off Shop", "C.S. Shop", "CS Shop No.-1".
+# The dotted forms are written every which way, so the dots and spaces are
+# all optional, and a trailing shop number goes with it.
+SHOPY = re.compile(r'\s*\b(f\s*\.?\s*l\s*\.?\s*(off|on)\s*shop|floff\s*shop|c\s*\.?\s*s\s*\.?\s*shop|csshop|off\s*shop|on\s*shop)\b\.?\s*((no)?\s*\.?\s*-?\s*\d+)?', re.I)
 KEEPUP = {'AM', 'PM', 'BBQ', 'KFC', 'TGI', 'JW', 'ITC', 'PDK', 'SN', 'BT'}
 LOWER = {'and', 'the', 'of', 'cum', 'by', 'at', 'in', 'on', 'for', 'a', 'an'}
 
@@ -89,6 +92,11 @@ VENUE = re.compile(r'\b(?:bar|restaurant|resto|hotel|cafe|caf\u00e9|club|lounge|
 HONORIFIC = re.compile(r'^\s*(smt|sri|shri|mr|mrs|ms|dr)\b\.?\s', re.I)
 ENTITY = re.compile(r'\b(law\s*&?\s*company|enterprises?|hospitality|ventures?|traders?|agenc(y|ies))\b', re.I)
 
+# Municipal and revenue references that identify a plot, not a shop front:
+# "K.M.C. Ward No. 96", "Chandpur GP", "Mouza Doperia", "J.L. No. 121".
+ADMIN = re.compile(r'\b(ward\s*no|k\.?\s*m\.?\s*c\.?|gram\s*panchayat|g\.?\s*p\.?|'
+                   r'mouza|mouja|j\.?\s*l\.?\s*no|khatian|kh\s*no)\b', re.I)
+
 # Telling "Monalisha Mallick" from "Golden Empire" by shape alone does not
 # work: most bars here are also two capitalised words. A surname in the last
 # position is the one signal that is both narrow and explainable, so that is
@@ -109,6 +117,7 @@ def name_needs_review(raw_name, cleaned):
     """True when the name looks like a person or a legal entity rather than a
     trading name a customer would recognise."""
     if HONORIFIC.search(str(raw_name)): return True
+    if ADMIN.search(cleaned): return True
     if VENUE.search(cleaned): return False            # a venue word settles it
     if ENTITY.search(cleaned): return True
     toks = cleaned.replace('.', ' ').split()

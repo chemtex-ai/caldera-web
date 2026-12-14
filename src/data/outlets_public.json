@@ -396,8 +396,36 @@
   "pint": true
  },
  {
+  "name": "Ahmadpur",
+  "area": "Birbhum",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
+ },
+ {
   "name": "Preach",
   "area": "Central Kolkata",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Saha Departmental Store",
+  "area": "Cooch Behar",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Ghoomti",
+  "area": "Darjeeling",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Mayfair Hotel",
+  "area": "Darjeeling",
   "type": "Bar & Restaurant",
   "tap": false,
   "pint": true
@@ -420,6 +448,27 @@
   "name": "Spencers, Maheshtala",
   "area": "Diamond Harbour",
   "type": "Supermarket",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Video Plaza",
+  "area": "Durgapur",
+  "type": "Bar & Restaurant",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Chanditala",
+  "area": "Hooghly",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Khalisani",
+  "area": "Hooghly",
+  "type": "Wine Shop",
   "tap": false,
   "pint": true
  },
@@ -448,6 +497,27 @@
   "name": "Spencers, RD Mall",
   "area": "Howrah",
   "type": "Supermarket",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Islampur",
+  "area": "Islampur",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Dhupguri",
+  "area": "Jalpaiguri",
+  "type": "Wine Shop",
+  "tap": false,
+  "pint": true
+ },
+ {
+  "name": "Matelli",
+  "area": "Jalpaiguri",
+  "type": "Wine Shop",
   "tap": false,
   "pint": true
  },
@@ -907,6 +977,13 @@
   "pint": true
  },
  {
+  "name": "Spencers Retail",
+  "area": "Siliguri",
+  "type": "Supermarket",
+  "tap": false,
+  "pint": true
+ },
+ {
   "name": "Spencers Retail, Vega Mall",
   "area": "Siliguri",
   "type": "Supermarket",
@@ -984,6 +1061,13 @@
   "type": "Club",
   "tap": true,
   "pint": false
+ },
+ {
+  "name": "Caldera on Tap — Quest",
+  "area": "South Kolkata",
+  "type": "Wine Shop",
+  "tap": true,
+  "pint": true
  },
  {
   "name": "Cheers Wine",

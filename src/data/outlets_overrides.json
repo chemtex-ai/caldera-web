@@ -1,11 +1,30 @@
 {
-  "_comment": "Human decisions that the automatic rules cannot make. Keyed on retail_id, which is stable; names are not. 'hold' keeps an outlet off the site and says why. 'name' replaces the cleaned trading name.",
+  "_comment": "Human decisions the automatic rules cannot make. Keyed on retail_id, which is stable; names are not. 'hold' keeps an outlet off the site and says why. 'name' replaces the cleaned trading name. 'area' places an outlet the zone cannot place, and clears the 'area missing' review flag.",
   "hold": {
-    "08/2025/0001": "ERP zone says Hooghly but the outlet is in Mathabhanga, Cooch Behar. Same problem.",
     "26/2014/0010": "Name is 'FL OFF shop at PS- Nimta' - a police-station reference, not a trading name a customer could look for.",
-    "27/2013/0012": "Name is 'Chandpur GP' - a gram panchayat, not a shop front."
+    "27/2013/0012": "Name is 'Chandpur GP' - a gram panchayat, not a shop front.",
+    "04/2006/0162": "Simma Restaurant - no area in the ERP and the Darjeeling zone covers both the hills and Siliguri. Needs a human to say which.",
+    "07/2012/0066": "COCKTAIL FL OFF Shop - area reads 'Shop:3'. No way to place it.",
+    "07/2012/0016": "Ektiasal FL OFF Shop - area '5 Mile' is probably Sevoke Road, Siliguri, but probably is not good enough to send someone 65 km.",
+    "07/2013/0021": "Utsho Hotel - 'Dakshin Ektiasal' sits between Siliguri and Jalpaiguri. Same problem.",
+    "27/2025/0008": "FIRANGIPANI SUITES - 'Chakpanchuria', zone 'WB-Other'. Cannot place it with confidence."
   },
   "name": {
-    "04/2024/0004": "BEVCO Retail, Champasari"
+    "04/2024/0004": "BEVCO Retail, Champasari",
+    "30/2025/0007": "Caldera on Tap — Quest"
+  },
+  "area": {
+    "04/2020/0003": "Siliguri",
+    "04/2006/0159": "Darjeeling",
+    "04/2006/0104": "Darjeeling",
+    "07/2006/0042": "Jalpaiguri",
+    "07/2006/0069": "Jalpaiguri",
+    "08/2025/0001": "Cooch Behar",
+    "06/2006/0091": "Hooghly",
+    "06/2006/0132": "Hooghly",
+    "02/2008/0004": "Durgapur",
+    "18/2006/0044": "Islampur",
+    "03/2006/0008": "Birbhum",
+    "30/2025/0007": "South Kolkata"
   }
 }

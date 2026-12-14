@@ -73,7 +73,7 @@ def overrides():
     f = HERE / 'data' / 'outlets_overrides.json'
     if not f.exists(): return {'hold': {}, 'name': {}}
     o = json.loads(f.read_text(encoding='utf-8'))
-    return {'hold': o.get('hold', {}), 'name': o.get('name', {})}
+    return {'hold': o.get('hold', {}), 'name': o.get('name', {}), 'area': o.get('area', {})}
 
 
 def key(rec):
@@ -96,6 +96,9 @@ def write(recs, source):
     for o in recs:
         rid = o.get('retail_id', '')
         if rid in ov['name']: o['name'] = ov['name'][rid]
+        if rid in ov['area']:
+            o['area'] = ov['area'][rid]
+            o['review'] = [r for r in o['review'] if r != 'area missing']
         if rid in ov['hold']: o['review'].append('held: ' + ov['hold'][rid])
     ok, review = clean.split(recs)
 
